@@ -1,0 +1,10 @@
+{
+  "name": "Credo Hiring",
+  "short_name": "Credo",
+  "description": "AI-native hiring for banks, lenders, insurers and wealth firms in India.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#FFFFFF",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "credo-hiring",
+  "private": true,
+  "type": "module",
+  "description": "Credo Hiring: AI-native hiring for BFSI. Static app plus one Vercel function."
+}
